@@ -236,6 +236,9 @@ def hello_world():
 def api_hello():
     return {"message": "Hello, World!", "timestamp": datetime.datetime.now().isoformat()}
 
+# For Vercel deployment
+app.debug = True
+
 if __name__ == '__main__':
     print("🚀 Starting Enhanced Hello World App...")
     print("📱 Open your browser and go to: http://localhost:5000")
